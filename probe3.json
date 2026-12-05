@@ -1,0 +1,1 @@
+{"rules":[{"regex":["#EXT-X-DISCONTINUITY\\r*\\n*[\\s\\S]*?#EXT-X-DISCONTINUITY"]}]}
